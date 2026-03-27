@@ -83,12 +83,12 @@ export default function LoadingPage() {
           </div>
 
           {/* Decorative Lines */}
-          <div className="absolute bottom-12 left-12 right-12 flex justify-between items-end opacity-20">
+          <div className="absolute bottom-8 left-8 right-8 md:bottom-12 md:left-12 md:right-12 flex justify-between items-end opacity-20">
             <div className="flex flex-col gap-1">
-              <div className="w-12 h-0.5 bg-white" />
-              <div className="w-8 h-0.5 bg-white" />
+              <div className="w-8 md:w-12 h-0.5 bg-white" />
+              <div className="w-6 md:w-8 h-0.5 bg-white" />
             </div>
-            <div className="text-[8px] font-mono text-white uppercase tracking-widest">
+            <div className="text-[7px] md:text-[8px] font-mono text-white uppercase tracking-widest">
               Est. 2026 // Dubai, UAE
             </div>
           </div>

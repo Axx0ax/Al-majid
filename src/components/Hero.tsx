@@ -46,10 +46,11 @@ export default function Hero() {
           >
             <button 
               onClick={() => document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' })}
-              className="group relative px-6 md:px-8 py-3 md:py-4 bg-white text-black font-bold uppercase tracking-widest overflow-hidden transition-all hover:pr-12 text-xs md:text-base"
+              className="group relative px-8 md:px-10 py-4 md:py-5 bg-white text-black font-black uppercase tracking-[0.2em] overflow-hidden transition-all hover:bg-amber-500 text-[10px] md:text-xs flex items-center gap-4"
             >
               <span className="relative z-10">Explore Gallery</span>
-              <ChevronRight className="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all" size={20} />
+              <ChevronRight className="relative z-10 transition-transform group-hover:translate-x-2" size={18} />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-black/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
             </button>
             <button 
               onClick={() => window.dispatchEvent(new CustomEvent('open-booking'))}

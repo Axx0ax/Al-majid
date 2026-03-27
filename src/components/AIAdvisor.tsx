@@ -43,9 +43,9 @@ const AIAdvisor = React.memo(function AIAdvisor() {
     <>
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-6 right-6 z-50 p-4 bg-amber-500 text-black rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center gap-2 font-bold"
+        className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 p-3 md:p-4 bg-amber-500 text-black rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center gap-2 font-bold"
       >
-        <Bot size={24} />
+        <Bot size={20} className="md:w-6 md:h-6" />
         <span className="hidden md:inline">AI Advisor</span>
       </button>
 
@@ -55,7 +55,7 @@ const AIAdvisor = React.memo(function AIAdvisor() {
             initial={{ opacity: 0, y: 100, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 100, scale: 0.9 }}
-            className="fixed bottom-24 right-6 z-50 w-[90vw] md:w-[400px] h-[500px] bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl flex flex-col overflow-hidden"
+            className="fixed bottom-20 right-4 md:bottom-24 md:right-6 z-50 w-[calc(100vw-2rem)] md:w-[400px] h-[70vh] md:h-[500px] bg-zinc-900 border border-zinc-800 rounded-2xl shadow-2xl flex flex-col overflow-hidden"
           >
             <div className="p-4 bg-zinc-800 flex justify-between items-center">
               <div className="flex items-center gap-2">

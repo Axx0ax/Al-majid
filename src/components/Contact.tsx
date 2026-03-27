@@ -31,7 +31,7 @@ export default function Contact() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-8xl font-black uppercase tracking-tighter leading-none mb-8"
+            className="text-4xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none mb-8"
           >
             Contact <br />
             <span className="text-amber-500 italic">Al-Majid</span>
@@ -89,7 +89,7 @@ export default function Contact() {
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="bg-zinc-900/50 border border-zinc-800 p-12 rounded-3xl relative overflow-hidden"
+            className="bg-zinc-900/50 border border-zinc-800 p-6 md:p-12 rounded-3xl relative overflow-hidden"
           >
             {isSubmitted ? (
               <motion.div 
@@ -136,8 +136,10 @@ export default function Contact() {
                     <label className="text-[10px] uppercase tracking-widest text-zinc-500 font-bold">Message</label>
                     <textarea rows={5} required className="w-full bg-black border border-zinc-800 rounded-xl px-6 py-4 text-white focus:ring-1 focus:ring-amber-500 outline-none transition-all resize-none"></textarea>
                   </div>
-                  <button type="submit" className="w-full py-5 bg-amber-500 text-black font-black uppercase tracking-widest hover:bg-amber-400 transition-all flex items-center justify-center gap-3">
-                    Send Message <Send size={18} />
+                  <button type="submit" className="group relative w-full py-6 bg-amber-500 text-black font-black uppercase tracking-[0.2em] overflow-hidden transition-all hover:bg-white text-[10px] md:text-xs flex items-center justify-center gap-3">
+                    <span className="relative z-10">Send Message</span>
+                    <Send size={18} className="relative z-10 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
                   </button>
                 </form>
               </>

@@ -81,27 +81,37 @@ export default function CarDetail() {
               <p className="text-zinc-500 text-xl font-medium">{car.brand} Excellence</p>
             </div>
 
-            <div className="grid grid-cols-2 gap-8 py-8 border-y border-zinc-900">
-              <div>
-                <div className="text-[10px] text-zinc-600 uppercase tracking-widest mb-2">Starting From</div>
-                <div className="text-4xl font-black text-amber-500">AED {car.price.toLocaleString()}</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 py-8 border-y border-zinc-900">
+              <div className="space-y-1">
+                <div className="text-[10px] text-zinc-600 uppercase tracking-[0.2em] font-bold">Starting From</div>
+                <div className="flex items-baseline gap-2">
+                  <span className="text-lg font-black text-amber-500/50 uppercase">AED</span>
+                  <span className="text-4xl md:text-5xl font-black text-amber-500 tracking-tighter">{car.price.toLocaleString()}</span>
+                </div>
               </div>
-              <div className="text-right">
-                <div className="text-[10px] text-zinc-600 uppercase tracking-widest mb-2">Monthly Installment</div>
-                <div className="text-4xl font-black text-white">AED {car.monthlyPayment.toLocaleString()}</div>
+              <div className="sm:text-right space-y-1">
+                <div className="text-[10px] text-zinc-600 uppercase tracking-[0.2em] font-bold">Monthly Installment</div>
+                <div className="flex items-baseline gap-2 sm:justify-end">
+                  <span className="text-lg font-black text-white/30 uppercase">AED</span>
+                  <span className="text-4xl md:text-5xl font-black text-white tracking-tighter">{car.monthlyPayment.toLocaleString()}</span>
+                </div>
               </div>
             </div>
 
-            <div className="grid grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {[
-                { label: 'Power', val: car.specs.power, icon: <Zap size={18} /> },
-                { label: '0-100 km/h', val: car.specs.acceleration, icon: <CalcIcon size={18} /> },
+                { label: 'Power Output', val: car.specs.power, icon: <Zap size={18} /> },
+                { label: '0-100 KM/H', val: car.specs.acceleration, icon: <CalcIcon size={18} /> },
                 { label: 'Warranty', val: '5 Years', icon: <Shield size={18} /> },
               ].map((spec, i) => (
-                <div key={i} className="p-6 bg-zinc-900 rounded-2xl border border-zinc-800">
-                  <div className="text-amber-500 mb-3">{spec.icon}</div>
-                  <div className="text-[10px] text-zinc-500 uppercase tracking-widest mb-1">{spec.label}</div>
-                  <div className="text-lg font-bold text-white">{spec.val}</div>
+                <div key={i} className="p-6 bg-zinc-900/50 rounded-2xl border border-zinc-800 flex items-center gap-6 sm:flex-col sm:items-start sm:gap-4 transition-colors hover:bg-zinc-900">
+                  <div className="w-12 h-12 rounded-xl bg-black flex items-center justify-center text-amber-500 border border-zinc-800 shrink-0">
+                    {spec.icon}
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-zinc-500 uppercase tracking-[0.2em] font-bold mb-1">{spec.label}</div>
+                    <div className="text-xl font-black text-white tracking-tight">{spec.val}</div>
+                  </div>
                 </div>
               ))}
             </div>

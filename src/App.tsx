@@ -71,10 +71,10 @@ const Navbar = React.memo(function Navbar() {
     )}>
       <div className="max-w-7xl mx-auto flex justify-between items-center gap-4">
         <div className="flex items-center gap-2 cursor-pointer group shrink-0" onClick={() => handleNavClick('/')}>
-          <div className="w-8 h-8 bg-amber-500 rounded-sm flex items-center justify-center font-black text-black text-lg transition-transform group-hover:scale-110">M</div>
+          <div className="w-8 h-8 md:w-10 md:h-10 bg-amber-500 rounded-sm flex items-center justify-center font-black text-black text-lg md:text-xl transition-transform group-hover:scale-110">M</div>
           <div className="flex flex-col leading-none">
-            <span className="text-base md:text-lg font-black uppercase tracking-tighter text-white">Al-Majid</span>
-            <span className="text-[6px] md:text-[7px] font-bold uppercase tracking-[0.1em] bg-amber-500 text-black px-1 mt-3 hidden xs:block">Automotive Group</span>
+            <span className="text-base md:text-xl font-black uppercase tracking-tighter text-white">Al-Majid</span>
+            <span className="text-[6px] md:text-[8px] font-bold uppercase tracking-[0.15em] bg-amber-500 text-black px-1 mt-1 hidden xs:block">Automotive Group</span>
           </div>
         </div>
 
